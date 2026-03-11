@@ -23,7 +23,7 @@ jobs:
         pip install pyinstaller
         
     - name: Build with PyInstaller
-      run: pyinstaller --onefile --windowed roket.py
+      run: pyinstaller --onefile --windowed main.py
       # Catatan: --windowed ditambahkan agar saat .exe dibuka, layar hitam CMD tidak ikut muncul
       
     - name: Upload Artifact
