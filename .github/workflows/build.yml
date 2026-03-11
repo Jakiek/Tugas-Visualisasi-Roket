@@ -30,4 +30,4 @@ jobs:
       uses: actions/upload-artifact@v4
       with:
         name: roket-exe
-        path: dist/roket.exe
+        path: dist/main.exe
